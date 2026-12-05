@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nafismubarok.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nafismubarok.vercel.app-c9a14a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://nafismubarok-portofolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nafismubarok.vercel.app-c9a14a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/muhammad-nafis-mubarok-b88bab247/"><img src="https://img.shields.io/badge/LinkedIn-Nafis%20Mubarok-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nfsmubarok@gmail.com"><img src="https://img.shields.io/badge/Email-nfsmubarok%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
